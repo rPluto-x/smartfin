@@ -6,22 +6,22 @@
 
 ![Hero Page Image](image.png)
 
-## 💸 Key Capabilities
+# 💸 Key Capabilities
 
-### 1. Hedera-Powered Transactions
+## 1. Hedera-Powered Transactions
 
 * 🔁 **Instant HBAR Transfers:** Send HBAR tokens to any customer in your database directly from Telegram.
 * 🎁 **Automated Airdrops:** Schedule or trigger token distributions to user segments or your entire customer base.
 * 🎉 **Custom Gifting:** Create personalized token gifts to thank or incentivize individual customers.
 * ⚡ **Micro-fee Efficiency:** Leverage Hedera’s low transaction fees for cost-effective micropayments.
 
-### 2. AI-Driven Financial Insights
+## 2. AI-Driven Financial Insights
 
 * 📊 **Real-Time Tracking:** Monitor incomes, expenses, and transaction flows with live dashboards.
 * 🤖 **Smart Recommendations:** Receive AI-powered suggestions for budgeting, expense reduction, and growth strategies.
 * 📈 **Custom Reports:** Generate downloadable analytics and visualizations for stakeholders.
 
-### 3. Telegram Bot Integration
+## 3. Telegram Bot Integration
 
 Interact with **@Finnebulabot** on Telegram for a fully conversational financial experience:
 
@@ -34,7 +34,7 @@ Interact with **@Finnebulabot** on Telegram for a fully conversational financial
 
 ---
 
-## 🛠️ Architecture Overview
+# 🛠️ Architecture Overview
 
 ```plaintext
 [User via Telegram] <--> [Finnebulabot Service (NestJS)] <--> [SmartFin API (Next.js)]
@@ -52,7 +52,7 @@ Interact with **@Finnebulabot** on Telegram for a fully conversational financial
 
 ---
 
-## 🔧 Tech Stack
+# 🔧 Tech Stack
 
 | Layer              | Technology                    |
 | ------------------ | ----------------------------- |
@@ -67,16 +67,16 @@ Interact with **@Finnebulabot** on Telegram for a fully conversational financial
 
 ---
 
-## 🚀 Getting Started
+# 🚀 Getting Started
 
-### Prerequisites
+## Prerequisites
 
 * **Node.js** v14 or above
 * **MongoDB** instance (local or Atlas)
 * **Hedera Account:** Operator ID & Private Key
 * **Telegram Bot:** Token from BotFather
 
-### Setup & Installation
+## Setup & Installation
 
 1. **Clone repository:**
 
@@ -116,7 +116,7 @@ Interact with **@Finnebulabot** on Telegram for a fully conversational financial
 
 ---
 
-## 📂 Project Structure
+# 📂 Project Structure
 
 ```
 smartfin/
@@ -136,7 +136,7 @@ smartfin/
 
 ---
 
-## 🌟 Contributors
+# 🌟 Contributors
 
 * **Okoye Emmanuel Obiajulu** ([Obiajulu-gif](https://github.com/Obiajulu-gif/))
 * **Ekene Samuel Chinwendu** ([Ekenesamuel8](https://github.com/Ekenesamuel8/))
